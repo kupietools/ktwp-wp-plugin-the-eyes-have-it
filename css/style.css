@@ -61,7 +61,7 @@ border: 0.25px solid #eee;
 
 
 	
-.ktwp_eyesHaveIt-control:hover>.ktwp_eyesHaveIt-icon, .ktwp_eyesHaveIt-panel-icon:hover {width:36px;}
+.ktwp_eyesHaveIt-control:hover>.ktwp_eyesHaveIt-icon {width:36px;}
 
 .ktwp_eyesHaveIt-icon:hover {
 	background: #ffd;
